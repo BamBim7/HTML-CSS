@@ -1,0 +1,66 @@
+/* CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Times New Roman', sans-serif;
+    background: linear-gradient(to right, #4e73df, #1cc88a);
+}
+
+/* NAVBAR */
+nav {
+    display: flex;              /* FLEXBOX */
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);   /* BOX SHADOW */
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 15px;
+    color: black;
+    transition: 0.3s;           /* TRANSITION */
+}
+
+nav a:hover {                   
+    color: #4e73df;
+    transform: scale(1.1);      
+}
+
+/* CONTAINER GRID */
+.container {
+    display: grid;              
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+/* CARD */
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+}
